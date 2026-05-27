@@ -26,9 +26,9 @@ aisecurity/                          ← 根目录
 
 一条 AI 对话的数据流路径、三种知识提取机制、四类角色的处境与应对、四层防御模型。
 
-- **在线查看**：[蔡东赟-AI数据主权白皮书-v20.html](ai-data-sovereignty/蔡东赟-AI数据主权白皮书-v20.html)
-- **Markdown**：[蔡东赟-AI数据主权白皮书-v20.md](ai-data-sovereignty/蔡东赟-AI数据主权白皮书-v20.md)
-- **PDF 下载**：[蔡东赟-AI数据主权白皮书-v20.pdf](ai-data-sovereignty/蔡东赟-AI数据主权白皮书-v20.pdf)
+- **在线查看**：[AI数据主权白皮书-蔡东赟-v20.html](ai-data-sovereignty/AI数据主权白皮书-蔡东赟-v20.html)
+- **Markdown**：[AI数据主权白皮书-蔡东赟-v20.md](ai-data-sovereignty/AI数据主权白皮书-蔡东赟-v20.md)
+- **PDF 下载**：[AI数据主权白皮书-蔡东赟-v20.pdf](ai-data-sovereignty/AI数据主权白皮书-蔡东赟-v20.pdf)
 
 ## 添加新报告
 
